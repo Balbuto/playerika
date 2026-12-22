@@ -96,5 +96,5 @@ PLAYERIKA — плеер для Android: локальная библиотека
 
 ## Благодарности
 
-Приложение перенесено с iOS-версии проекта [PureMusic iOS («Н.Музыка» / Plastinka)](https://github.com/illaitar/puremusicios).
+Приложение создавалось на основе iOS-версии проекта [PureMusic iOS («Н.Музыка» / Plastinka)](https://github.com/illaitar/puremusicios).
 Каталог AutoEQ / RTINGS, используемый для коррекции наушников, взят из iOS-версии.
